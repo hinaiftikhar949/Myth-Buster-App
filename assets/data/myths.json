@@ -1,0 +1,122 @@
+
+[
+    {
+      "Title":"More megapixels mean better cameras",
+      "Description":"People think a higher megapixel count always means sharper and better photos.",
+      "Truth":"Image quality depends more on sensor size, lens, and processing, not just megapixels.",
+      "Images": [ 
+               "https://elements-resized.envatousercontent.com/elements-video-cover-images/1522a0cb-5041-4fc2-8805-48f1a32c9b1b/video_preview/video_preview_0001.jpg?w=500&cf_fit=cover&q=85&format=auto&s=85cfcf4c013d91a4d70f6f087a32fc8cbcdfa5b23cae7d35d327f6795cc703de",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8v8Naw-crsLVKyb5_KsWYfhIns3d2o_ju7A&s",
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ107KYo_GuT-0AxljMXVIZlwIm4MqIo9SA6g&s",            
+              "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVBoNOlg0K-yX2T8CorGPGALmGc8MdkwMqYA&s",
+              "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY5UHJo3EgVPge0arcJVtBJf6WMzP_S4lJ0xcmHoM7eHZ7u6uyR7zrD739fYdwj6XNl3M&usqp=CAU"
+              
+              ]
+                
+    },
+    {
+      "Title":"Incognito mode makes you invisible online",
+      "Description":"Many believe browsing in incognito hides everything from everyone.",
+      "Truth":"It only hides activity locally. ISPs, websites, and employers can still track you.",
+      "Images":[
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY1wBFerY6sQ2w_WG3NIV4l4D_mHY7Xy3VcQ&s",
+               "https://cdn.systweak.com/content/wp/bg_systweak_com/uploads/2023/07/Can-Anyone-See-What-I-Searched-In-Incognito-Mode-.jpg",
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSoRBweriw2h597quybHp-VWmjuDUUsOnZZDXmHY6UBLAdK1IUEpeHGioD86tZM8y-h1KE&usqp=CAU",
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyCM9MB93Hr4ZLkGwv25hBeS6j47B8PtoZr9-tAj6Wconpq6x7k0vqCKLZTvVcMOz7TSg&usqp=CAU",
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTw4srsCOREi8r3VCHxyESacOFo5WiV4iUpUQ&s"
+              ]
+    },
+
+    {
+      "Title":"Closing background apps saves battery",
+      "Description": "Users often close apps thinking it stops them from draining the battery.",
+      "Truth":"Modern OS handles apps efficiently. Constant closing can drain more power.",
+      "Images":[
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtxBRaOJ26pX-MkILa0q9TBhG-jGOFBo0osg&s",
+               "https://i.ytimg.com/vi/xIqQbIJGYOU/maxresdefault.jpg",
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ33McDGgu3tTXu-nViNzmRr7lixI8P5MKzzg&s",
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHHbX76E8pbEyKkFFdCXmTrgQ3y0ZkbECZMQ&s"
+              ]
+    },
+    {
+      "Title":"Charging overnight ruins your phone battery",
+      "Description":"Many think leaving a phone plugged in all night damages the battery.",
+      "Truth":"Phones stop charging at 100%. Heat and charge cycles matter more than overnight charging.",
+      "Images":[
+                "https://cdn2.vectorstock.com/i/1000x1000/98/26/phone-battery-charging-icon-recharge-symbol-vector-32129826.jpg",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQLhEQ6NwqIfzaQ1CwMGSzuBcapVu2N4bgRw&s",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMqeuNzD525-szmPyI1d98vE-W2j-QJQdEcw&s",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsu1P-OFD2QqlSW4XlugVORJEgy4TG4US6GA&s"
+              ]
+    },
+    {
+      "Title":"Macs cant get viruses",
+      "Description":"People believe Apple devices are immune to malware and viruses.",
+      "Truth":"Macs are less targeted but not immune. They can still get infected by malicious software.",
+      "Images":[
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCM3-T0EHT3hNSCzbcArjA14lVc9qm6x6V7g&s",
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkfihHjaRYJ4ocAdNx2CRJ2Vl7oaKNl1UhAA&s",
+               "https://cdn.mos.cms.futurecdn.net/8wom7TXsEex7ExUd8LhF2n-1200-80.jpg",
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlJoRpkMTk9fWCZ8Zxu1h8V4gv2Esd0qtdAw&s"
+              ]
+    },
+    {
+      "Title":"More RAM always makes computers faster",
+      "Description":"Many assume upgrading RAM alone guarantees top performance.",
+      "Truth":"RAM helps multitasking, but CPU speed, storage, and software optimization matter too.",
+      "Images": [
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBZLmMSEddgrmpvjnQGHLRoz_qBDd8QnEawQ&s",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdAmlpZL808h4aDtqhAAHaYlzSNTFuo_BOHg&s",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRbhCAelFcME2bxvvcN_Grufcw4HdyzEbtGA&s",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPfq_0R-qI4WHE5ja3n-SPBd_H_UpyOVSX6g&s",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvnzBvubXGeOAMsZbziDWX3Sdj6TQVs5mBrw&s"  
+               ]
+    },
+    {
+      "Title":"Emptying recycle bin deletes files forever",
+      "Description":"People believe once files are deleted from recycle bin, they are gone forever.",
+      "Truth":"Deleted files can still be recovered until new data overwrites that storage space.",
+      "Images": [
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWBRJl8MNFJGW729r-2X0AIUV0ylTB9-VHog&s",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu8DPIG15p1QSzXQpjEIylk_BTsevLBnUPRg&s",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4N_utZKD_B5Pv50_gH0wp7hdm13LDGQDCOg&s",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKft4xStaPAEu-GPNIFZCUPAYeJf0Dd_Ao8g&s"
+               ]
+    },
+    {
+      "Title":"5G networks are harmful",
+      "Description":"Some think 5G radiation causes health issues like cancer or brain damage.",
+      "Truth":"No scientific evidence supports this. 5G signals are within safe radiation limits.",
+      "Images":[
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSheqd47wegVwgWax3E_6XQ_ZmUR0FKHzIYkg&s",
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhiOiPpiFEtHpJ9TGY8Tw5kUaN3jXCrO9uZA&s",
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZKxP-cJQzpNHa5C7H1Wp5i9xyTDY_HEWm4g&s",
+               "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS16L4B-OGPObqnI_zwnfCzXTA9h4J0EoOCUA&s"
+              ]
+    },
+    {
+      "Title":"More Wi-Fi bars mean faster internet",
+      "Description":"People think full bars guarantee maximum internet speed.",
+      "Truth":"Bars only show signal strength. Actual speed depends on your plan and router quality.",
+      "Images": [
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgYK4RD_OH3DpliYmX2_naSLbbzczkWLRiIA&s",
+                "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT_mgJhqjZgreJSiVO_4eruYHiSXRLjKgGbQ&s",
+                "https://www.hellotech.com/blog/wp-content/uploads/2022/03/how-to-boost-your-wifi-speed-hero.jpg",
+                "https://www.actcorp.in/sites/default/files/images/internet-connection-too-slow-blog-image.jpg"
+               ]
+
+    },
+    {
+      "Title":"Overcharging laptops destroys batteries",
+      "Description":"Users fear leaving laptops plugged in will damage the battery.",
+      "Truth":"Modern laptops prevent overcharging. Heat and battery cycles affect longevity more.",
+      "Images":[
+               "https://www.guidingtech.com/wp-content/uploads/Save-Battery-on-Any-Windows-Laptop.jpg",
+               "https://www.atulhost.com/wp-content/uploads/2016/06/laptop-maintenance.jpg",
+               "https://images.gizbot.com/img/2016/06/laptopnotcharging-14-1465907018.jpg",
+               "https://softwarekeep.com/cdn/shop/articles/Windows-11-Battery_520x500_d64ebeae-33d4-4454-8bea-a80f3f8ae347.webp?v=1737613470"
+        ]
+    }
+  ]
+
+
